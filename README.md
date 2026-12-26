@@ -1,2 +1,3 @@
-# VelaConnect-Releases
-Vela Connects | Signed Android APKs and release notes only
+# Vela Connect
+
+Android releases, release notes and corresponding source for Vela Connect.
